@@ -5,7 +5,8 @@ Our team:
 * Ihor Pomaranskyy ipomar@softserveinc.com Backend Tech Lead
 * Oleh Popovych opop1@softserveinc.com Frontend Tech Lead
 * Fedir Kumachynskyi fkima@softserveinc.com DevOps
-* Oksana Horishna ohoris@softserveinc.com Business Analyst, Product Owner
+* Oksana Horishna ohoris@softserveinc.com Business Analyst
+* Anastasiia Lutsykiv alutsy@softserveinc.com Business Analyst
 * Anastasiia Klymenko aklyme@softserveinc.com Designer
 * Angelina Ushakova ausha@softserveinc.com Designer
 * Tetiana Knysh tknys@softserveinc.com Open Tech Project Coordinator
