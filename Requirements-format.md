@@ -1,4 +1,4 @@
-On this project all requirements are represented in **User Stories** **Epics **.
+On this project all requirements are represented in **User Stories** **Epics**.
 
 ## User Story
 contains 5 sections: the Story itself, Assumptions & Constraints (information specific for each story that influences decisions on story criteria), Acceptance Criteria, Notes (useful information), and TBD (items without which the story is not ready and finalized; this section is empty when all issues and questions are resolved)
