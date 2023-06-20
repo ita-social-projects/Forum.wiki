@@ -1,12 +1,12 @@
 Our team:
 
-* Tetiana Knysh tknys@softserveinc.com Open Tech Project Coordinator
-* Ihor Kohut ikoh@softserveinc.com SoftServe Academy Mentor
-* Halyna Melnyk hmeln@softserveinc.com Mentor?, PM 
-* Volodymyr Dudnik vdudn@softserveinc.com Mentor?, PM
+* Halyna Melnyk hmeln@softserveinc.com Project Manager 
+* Volodymyr Dudnik vdudn@softserveinc.com Project Manager
+* Ihor Pomaranskyy ipomar@softserveinc.com Backend Tech Lead
+* Oleh Popovych opop1@softserveinc.com Frontend Tech Lead
+* Fedir Kumachynskyi fkima@softserveinc.com DevOps
 * Oksana Horishna ohoris@softserveinc.com Business Analyst, Product Owner
 * Anastasiia Klymenko aklyme@softserveinc.com Designer
 * Angelina Ushakova ausha@softserveinc.com Designer
-* Ihor Pomaranskyy ipomar@softserveinc.com Backend Expert
-* Fedir Kumachynskyi fkima@softserveinc.com DevOps
-* Oleh Popovych opop1@softserveinc.com Frontend Expert
+* Tetiana Knysh tknys@softserveinc.com Open Tech Project Coordinator
+* Ihor Kohut ikoh@softserveinc.com SoftServe Academy Mentor
