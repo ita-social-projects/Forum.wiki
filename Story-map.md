@@ -1,8 +1,6 @@
 
 [Story Map](https://softserveinc-my.sharepoint.com/personal/ohoris_softserveinc_com/Documents/Forum_Story%20map.xlsx?web=1)
 
-[Roles&Permissions](https://softserveinc-my.sharepoint.com/personal/ohoris_softserveinc_com/Documents/Forum_Story%20map.xlsx?web=1)
-
 
 
 
