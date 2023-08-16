@@ -1,0 +1,1 @@
+Link to Excel file with non-functional requirements: [link](https://softserveinc-my.sharepoint.com/:x:/p/ohoris/EbL6OpCGjhhIte0vlfYHRYYB8ZFi1rXdEXhHnrzlj55khQ?e=84rMJd)
