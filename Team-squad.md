@@ -16,7 +16,7 @@
 | Name               | Position/Role | Responsibilities       | Period of Involvement (dd/mm/yyyy) |                                                 
 |--------------------|---------------|------------------------|------------------------------------|
 |Yaroslav Shchudlyk   | Dev           | product development    |29.06.2023 - Now            | 
-| Bilous Sofiya | Dev           | product development    |29.06.2023 - Now               | 
+| [Bilous Sofiya](https://github.com/BelousSofiya) | Dev           | product development    |29.06.2023 - Now               | 
 | Illia Tarasenko | Dev           | product development    | 29.06.2023 - Now               | 
 | Liliia Vyshnevska   | Dev           | product development    | 29.06.2023 - Now               |
 | [Krymets Oleksandr](https://github.com/Krymets) | Dev           | product development    |  29.06.2023 - 03.10.2023 |  
