@@ -16,7 +16,7 @@
 | Name               | Position/Role | Responsibilities       | Period of Involvement (dd/mm/yyyy) |                                                 
 |--------------------|---------------|------------------------|------------------------------------|
 |Yaroslav Shchudlyk   | Dev           | product development    |29.06.2023 - Now            | 
-| Bilous Sofiya | Dev           | product development    |29.06.2023               | 
+| Bilous Sofiya | Dev           | product development    |29.06.2023 - Now               | 
 | Illia Tarasenko | Dev           | product development    | 29.06.2023 - Now               | 
 |    | Dev           | product development    |               |
 |   | Dev           | product development    |               |  
