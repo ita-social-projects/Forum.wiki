@@ -19,7 +19,7 @@
 | Bilous Sofiya | Dev           | product development    |29.06.2023 - Now               | 
 | Illia Tarasenko | Dev           | product development    | 29.06.2023 - Now               | 
 | Liliia Vyshnevska   | Dev           | product development    | 29.06.2023 - Now               |
-|   | Dev           | product development    |               |  
+| [Krymets Oleksandr](https://github.com/Krymets) | Dev           | product development    |  29.06.2023 - 03.10.2023 |  
 | | Dev           | product development ||
 |   | Dev           | product development    |               | 
 |  | Dev           | product development    |               | 
