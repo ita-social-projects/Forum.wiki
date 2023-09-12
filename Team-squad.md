@@ -1,4 +1,4 @@
-Our team:
+# Permanent Team:
 
 * Halyna Melnyk hmeln@softserveinc.com Project Manager 
 * Volodymyr Dudnik vdudn@softserveinc.com Project Manager
@@ -11,3 +11,17 @@ Our team:
 * Angelina Ushakova ausha@softserveinc.com Designer
 * Tetiana Knysh tknys@softserveinc.com Open Tech Project Coordinator
 * Ihor Kohut ikoh@softserveinc.com SoftServe Academy Mentor
+
+# Temporary Team
+| Name               | Position/Role | Responsibilities       | Period of Involvement (dd/mm/yyyy) |                                                 
+|--------------------|---------------|------------------------|------------------------------------|
+|   | Dev           | product development    |              | 
+|  | Dev           | product development    |               | 
+| | Dev           | product development    |               | 
+|    | Dev           | product development    |               |
+|   | Dev           | product development    |               |  
+| | Dev           | product development ||
+|   | Dev           | product development    |               | 
+|  | Dev           | product development    |               | 
+|  | Dev           | product development    |               | 
+|    | Dev           | product development    |              | 
