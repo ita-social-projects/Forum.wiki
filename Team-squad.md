@@ -15,7 +15,7 @@
 # Temporary Team
 | Name               | Position/Role | Responsibilities       | Period of Involvement (dd/mm/yyyy) |                                                 
 |--------------------|---------------|------------------------|------------------------------------|
-|Yaroslav Shchudlyk   | Dev           | product development    |              | 
+|Yaroslav Shchudlyk   | Dev           | product development    |29.06.2023              | 
 |  | Dev           | product development    |               | 
 | | Dev           | product development    |               | 
 |    | Dev           | product development    |               |
