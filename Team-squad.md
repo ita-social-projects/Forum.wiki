@@ -20,7 +20,7 @@
 | Illia Tarasenko | Dev           | product development    | 29.06.2023 - Now               | 
 | Liliia Vyshnevska   | Dev           | product development    | 29.06.2023 - Now               |
 | [Krymets Oleksandr](https://github.com/Krymets) | Dev           | product development    |  29.06.2023 - 03.10.2023 |  
-| [Makarii Hlyva](https://github.com/mojoym) | Dev           | product development | 03.08.2023 - 03.10.2023|
+| [Makarii Hlyva](https://github.com/mojoym) | Dev           | product development | 04.08.2023 - 03.10.2023|
 |   | Dev           | product development    |               | 
 |  | Dev           | product development    |               | 
 |  | Dev           | product development    |               | 
