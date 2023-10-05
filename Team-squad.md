@@ -19,7 +19,7 @@
 | [Bilous Sofiya](https://github.com/BelousSofiya) | Dev           | product development    |29.06.2023 - Now               | 
 | [Illia Tarasenko](https://github.com/RedSSD) | Dev           | product development    | 29.06.2023 - Now               | 
 | Liliia Vyshnevska   | Dev           | product development    | 29.06.2023 - Now               |
-| [Krymets Oleksandr](https://github.com/Krymets) | Dev           | product development    |  29.06.2023 - 03.10.2023 |  
+| [Krymets Oleksandr](https://github.com/Krymets) | Dev           | product development    |  29.06.2023 - 11.10.2023 |  
 | [Makarii Hlyva](https://github.com/mojoym) | Dev           | product development | 04.08.2023 - 03.10.2023|
 | [Uzun Diana](https://github.com/ddianaoo)   | Dev           | product development    |   29.06.2023 - Now            | 
 | [Oleksandra Chernenko](https://github.com/Shushunya) | Dev           | product development    |    29.06.2023 - Now           | 
