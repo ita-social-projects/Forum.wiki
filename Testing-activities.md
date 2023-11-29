@@ -1,1 +1,1 @@
-Test scenarios - [excel link](forum test scenarios)
+Test scenarios - [excel link](https://docs.google.com/spreadsheets/d/1aigzCAwFNkCqcclcauwaDO-AFlFXPFsDJ6WVHuhf-Dg/edit#gid=0)
