@@ -6,21 +6,16 @@ contains 5 sections: the Story itself, Assumptions & Constraints (information sp
 ### User Story template:
 **As a** [role] **I wan**t [goal] **so that** [benefit]
 
-**Assumptions & Constraints**
-
-[Listed assumptions, constraints, and dependencies relevant to this specific story]
 
 **Acceptance Criteria**
 
-[Testable criteria]
+[Testable criteria in Gherkin format]
 
 **Notes**
 
-[Non-acceptance items including technical information for developers]
-
 **TBD**
 
-[List all existing blockers, PO review state, and estimation needs]
+[List all links like designs, other user story, tasks]
 
 ### Attributes:
 
@@ -28,6 +23,8 @@ contains 5 sections: the Story itself, Assumptions & Constraints (information sp
 
 **Assigned To** Indicates the individual that owns the requirement implementation.
 
-**Priority** Indicates which requirements need to be implemented first.
+**Label** Indicates the type of the issue
 
-**Rank** Urgency indicates how soon the requirement is needed.
+**Status** Indicates the status of the user story
+
+**Milestone** Indicates to which sprint this user story belongs
