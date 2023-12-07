@@ -13,7 +13,7 @@ Audience: Client, BAs, Mentors (optional), Open Tech Rep, Designer (optional)
 
 3. **Project sync** (Wednesday 10:00-10:30. bi-weekly)
 
-Audience: BAs, Designer, BE & FE tech leaders, Mentors, DevOps, Open Tech Rep, IT Academia Rep
+Audience: BAs, Designer, BE & FE tech leaders, Dev team, Mentors, DevOps, Open Tech Rep, IT Academia Rep
 
 
 
