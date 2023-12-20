@@ -6,11 +6,11 @@
     ```bash
     pip install -r requirements.txt
     ```
-### Create the Database
+2. Create the Database
 
-1. Open your PostgreSQL database management tool or use the command line.
+* Open your PostgreSQL database management tool or use the command line.
 
-2. Create a new database with the following details:
+* Create a new database with the following details:
    - **Database Name (PG_DB):** `forum`
    - **Database User (PG_USER):** `postgres`
    - **Database Password (PG_PASSWORD):** `postgres`
