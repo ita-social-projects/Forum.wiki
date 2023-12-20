@@ -3,9 +3,11 @@
 ** For Production, Use Complex Names**
 
 ## 1. Install the required dependencies:
-    ``` bash
-    pip install -r requirements.txt
-    ```
+
+```bash
+pip install -r requirements.txt
+```
+
 ## 2. Create the Database
 
 * Open your PostgreSQL database management tool or use the command line.
