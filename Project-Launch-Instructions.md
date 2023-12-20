@@ -1,6 +1,7 @@
 # Setting Up a Local Server  on Port 8000
-** ps Global Variables in the Project, Example Filling, Resolve Conflicts by Adjusting Settings**
-** For Production, Use Complex Names**
+
+_**PS. Global Variables in the Project, Example Filling, Resolve Conflicts by Adjusting Settings.**_
+_**For Production, Use Complex Names.**_
 
 ## 1. Install the required dependencies:
 
