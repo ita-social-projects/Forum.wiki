@@ -1,6 +1,6 @@
 # Setting Up a Local Server  on Port 8000
-**### ps Global Variables in the Project, Example Filling, Resolve Conflicts by Adjusting Settings**
-**# For Production, Use Complex Names**
+** ### ps Global Variables in the Project, Example Filling, Resolve Conflicts by Adjusting Settings**
+** # For Production, Use Complex Names**
 
 1. Install the required dependencies:
     ```bash
