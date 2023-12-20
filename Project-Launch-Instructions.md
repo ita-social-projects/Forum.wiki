@@ -61,7 +61,6 @@ POSTGRES_DB=forumv2
 # Additional Configuration
 ALLOWED_ENV_HOST=localhost
 EMAIL_USE_TLS=1
-
 ```
 
 4.```bash
