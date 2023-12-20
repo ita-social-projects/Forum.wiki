@@ -57,7 +57,7 @@ PGADMIN_DEFAULT_EMAIL=admin@admin.com
 DEBUG=True
 ENGINE= # docker-compose.dev.yml
 
-POSTGRES_DB=forumv2
+POSTGRES_DB=forum
 
 # Additional Configuration
 ALLOWED_ENV_HOST=localhost
