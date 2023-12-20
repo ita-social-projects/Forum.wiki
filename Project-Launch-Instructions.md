@@ -64,15 +64,13 @@ EMAIL_USE_TLS=1
 
 ```
 
-4.
-```bash
+4.```bash
 python manage.py makemigrations
 ```
-5.
-```bash
+5.```bash
 python manage.py migrate```
-6.
-```bash
+
+6.```bash
 python manage.py runserver
 ```
 
