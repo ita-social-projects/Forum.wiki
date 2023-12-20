@@ -2,11 +2,11 @@
 ** ### ps Global Variables in the Project, Example Filling, Resolve Conflicts by Adjusting Settings**
 ** # For Production, Use Complex Names**
 
-1. Install the required dependencies:
+## 1. Install the required dependencies:
     ```bash
     pip install -r requirements.txt
     ```
-2. Create the Database
+## 2. Create the Database
 
 * Open your PostgreSQL database management tool or use the command line.
 
@@ -26,11 +26,9 @@
    GRANT ALL PRIVILEGES ON DATABASE forum TO postgres;
 
 
-3. Rename `sample.env` to `.env`.
+## 3. Rename `sample.env` to `.env`.
 
-### Setup .env
-
-```dotenv
+``` Setup .env
 # Database Details
 SECRET_KEY=1111
 PG_DB=forum
@@ -63,7 +61,7 @@ ALLOWED_ENV_HOST=localhost
 EMAIL_USE_TLS=1
 ```
 
-4. Run Local Server 
+## 4. Run Local Server 
  ```bash
 python manage.py makemigrations
 python manage.py migrate
