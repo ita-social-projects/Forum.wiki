@@ -54,7 +54,7 @@ CORS_ORIGIN_WHITELIST=
 PGADMIN_DEFAULT_PASSWORD=1
 PGADMIN_DEFAULT_EMAIL=admin@admin.com
 
-DEBUG=True
+DEBUG=True or False
 ENGINE= # docker-compose.dev.yml
 
 POSTGRES_DB=forum
