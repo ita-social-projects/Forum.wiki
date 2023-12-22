@@ -33,7 +33,7 @@ pip install -r requirements.txt
 
 ``` Setup .env
 # Database Details
-SECRET_KEY=1111
+SECRET_KEY=key ...# During the project implementation, replace it with a sophisticated data hashing mechanism
 PG_DB=forum
 PG_USER=postgres
 PG_PASSWORD=postgres
@@ -46,12 +46,12 @@ EMAIL_HOST=someuser@gmail.com
 EMAIL_PORT=587
 EMAIL_USE_TLS=1
 EMAIL_HOST_USER=test@test.com
-EMAIL_HOST_PASSWORD=test-password
+EMAIL_HOST_PASSWORD=test-password # During the project implementation, replace it with a sophisticated data hashing mechanism
 
 # Origin hostnames allowed to make cross-site HTTP requests
 CORS_ORIGIN_WHITELIST=
 
-PGADMIN_DEFAULT_PASSWORD=1
+PGADMIN_DEFAULT_PASSWORD=key ... # During the project implementation, replace it with a sophisticated data hashing mechanism
 PGADMIN_DEFAULT_EMAIL=admin@admin.com
 
 DEBUG=True or False
