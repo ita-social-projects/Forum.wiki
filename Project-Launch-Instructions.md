@@ -49,7 +49,7 @@ EMAIL_HOST_USER=test@test.com
 EMAIL_HOST_PASSWORD=test-password # During the project implementation, replace it with a sophisticated data hashing mechanism
 
 # Origin hostnames allowed to make cross-site HTTP requests
-CORS_ORIGIN_WHITELIST=
+CORS_ORIGIN_WHITELIST=sample filling =>"http://localhost:3000"
 
 PGADMIN_DEFAULT_PASSWORD=key ... # During the project implementation, replace it with a sophisticated data hashing mechanism
 PGADMIN_DEFAULT_EMAIL=admin@admin.com
@@ -60,8 +60,7 @@ ENGINE= # docker-compose.dev.yml
 POSTGRES_DB=forum
 
 # Additional Configuration
-ALLOWED_ENV_HOST=localhost
-EMAIL_USE_TLS=1
+ALLOWED_ENV_HOST=sample filling =>"http://localhost:3000"
 ```
 
 ## 4. Run Local Server 
