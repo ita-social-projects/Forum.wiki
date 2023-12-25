@@ -1,0 +1,45 @@
+**# Global variables backend and sample filling**
+
+## Django
+DEBUG=True or False #Django backend debug mode
+
+## db details
+* SECRET_KEY= key ... # Use rules for hashed data
+* PG_DB= database name
+* PG_USER= Database user
+* PG_PASSWORD= Database user password
+* DB_HOST=sample filling => localhost or '127.0.0.1' # Database host
+* DB_PORT=sample filling => 5432 # Database port
+
+## SMTP
+* EMAIL_BACKEND=django.core.mail.backends.smtp.EmailBackend
+* EMAIL_HOST="mail server address"
+* EMAIL_PORT=sample filling =>   523 # Server port
+* EMAIL_USE_TLS=sample filling =>  1
+* EMAIL_HOST_USER= User login
+* EMAIL_HOST_PASSWORD= key ... user password
+
+## Origin hostnames allowed to make cross-site HTTP requests
+* CORS_ORIGIN_WHITELIST="frontend address:port" 
+* ALLOWED_ENV_HOST="frontend address:port"
+
+## Used by Docker
+* PGADMIN_DEFAULT_PASSWORD= key ... #Use rules for hashed data. Used by Docker
+* PGADMIN_DEFAULT_EMAIL= "user login" sample filling admin@admin.com . Used by Docker
+* POSTGRES_DB= database name
+* ENGINE= #docker-compose.dev.yml
+
+**# Global variables frontend and sample filling**
+
+* REACT_APP_BASE_API_URL= sample filling => http://localhost:8000 # Path to the backend API server
+* REACT_APP_PUBLIC_URL= sample filling => http://localhost:3000 # Path to the frontend visualization
+
+## Global styles in design and frontend customization
+**Fonts:**
+- sample filling =>  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@200&display=swap');
+
+**Color:**
+  #61dafb,
+  #0B6C61,
+  #FFF,
+  #282c34,
