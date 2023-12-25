@@ -25,8 +25,9 @@ DEBUG=True or False #Django backend debug mode
 * EMAIL_HOST_PASSWORD= key ... user password
 
 ### Origin hostnames allowed to make cross-site HTTP requests
-* CORS_ORIGIN_WHITELIST="frontend address:port" 
-* ALLOWED_ENV_HOST="frontend address:port"
+* CORS_ORIGIN_WHITELIST="frontend address:port" #docker-compose and settings.py
+* CORS_ALLOWED_ORIGINS= sample filling => http://localhost:3000 #settings.py
+* ALLOWED_ENV_HOST="frontend address:port" #docker-compose and settings.py
 
 ### Used by Docker
 * PGADMIN_DEFAULT_PASSWORD= key ... #Use rules for hashed data. Used by Docker
@@ -35,9 +36,8 @@ DEBUG=True or False #Django backend debug mode
 * ENGINE= #docker-compose.dev.yml
 
 ## **Global variables frontend and sample filling**
-
 * REACT_APP_BASE_API_URL= sample filling => http://localhost:8000 # Path to the backend API server
-* REACT_APP_PUBLIC_URL= sample filling => http://localhost:3000 # Path to the frontend visualization
+* REACT_APP_PUBLIC_URL= sample filling => http://localhost:3000 # Path to the frontend visualization 
 
 ### Global styles in design and frontend customization
 **Fonts:**
