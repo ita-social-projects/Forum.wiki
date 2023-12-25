@@ -1,4 +1,4 @@
-# Global variables backend and sample filling
+# **Global variables backend and sample filling**
 
 ## Django
 DEBUG=True or False #Django backend debug mode
@@ -29,7 +29,7 @@ DEBUG=True or False #Django backend debug mode
 * POSTGRES_DB= database name
 * ENGINE= #docker-compose.dev.yml
 
-# Global variables frontend and sample filling
+# **Global variables frontend and sample filling**
 
 * REACT_APP_BASE_API_URL= sample filling => http://localhost:8000 # Path to the backend API server
 * REACT_APP_PUBLIC_URL= sample filling => http://localhost:3000 # Path to the frontend visualization
