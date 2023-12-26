@@ -79,6 +79,7 @@
 ├── manage.py
 ```
 # Tree frontend
+```tree
 ├── nginx.conf
 ├── package.json
 ├── package-lock.json
@@ -125,6 +126,7 @@
 │   ├── setupTests.js
 │   └── tests
 └── tscconfig.json
+```
 
 # Global variables
 ## **Global variables backend and sample filling**
