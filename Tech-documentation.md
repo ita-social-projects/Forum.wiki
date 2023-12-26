@@ -1,6 +1,129 @@
 # Architecture components
 ![image](https://github.com/ita-social-projects/Forum/assets/79923250/ff345135-d853-48a6-8584-baf7d030950a)
 
+# Tree backend
+├── administration
+│   ├── __init__.py
+│   ├── migrations
+│   ├── pagination.py
+│   ├── serializers.py
+│   ├── tests.py
+│   ├── urls.py
+│   └── views.py
+├── authentication
+│   ├── admin.py
+│   ├── apps.py
+│   ├── authentication.py
+│   ├── factories.py
+│   ├── __init__.py
+│   ├── migrations
+│   ├── models.py
+│   ├── serializers.py
+│   ├── tests
+│   ├── urls.py
+│   └── views.py
+├── forum
+│   ├── asgi.py
+│   ├── __init__.py
+│   ├── pagination.py
+│   ├── settings.py
+│   ├── urls.py
+│   └── wsgi.py
+├── images
+│   ├── __init__.py
+│   ├── serializers.py
+│   ├── tests
+│   ├── urls.py
+│   └── views.py
+├── profiles
+│   ├── admin.py
+│   ├── apps.py
+│   ├── factories.py
+│   ├── filters.py
+│   ├── __init__.py
+│   ├── migrations
+│   ├── models.py
+│   ├── permissions.py
+│   ├── serializers.py
+│   ├── tests
+│   ├── urls.py
+│   └── views.py
+├── public
+│   ├── media
+│   └── static
+├── search
+│   ├── filters.py
+│   ├── __init__.py
+│   ├── __pycache__
+│   ├── serializers.py
+│   ├── tests.py
+│   ├── urls.py
+│   └── views.py
+├── utils
+│   ├── dump_response.py
+│   └── unittest_helper.py
+├── validation
+│   ├── validate_edrpou.py
+│   ├── validate_foundation_year.py
+│   ├── validate_image.py
+│   ├── validate_password.py
+│   └── validate_phone_number.py
+├── pyproject.toml
+├── README.md
+├── requirements.txt
+├── sample.env
+├── schema.yml
+├── code_conventions.md
+├── LICENSE
+├── manage.py
+
+# Tree frontend
+├── nginx.conf
+├── package.json
+├── package-lock.json
+├── public
+│   ├── img
+│   ├── index.html
+│   ├── manifest.json
+│   ├── partners-images
+│   ├── profilepage
+│   ├── robots.txt
+│   └── svg
+├── sample.env
+├── src
+│   ├── App.css
+│   ├── App.js
+│   ├── components
+│   │   ├── adminPage
+│   │   ├── authorization
+│   │   ├── basicPage
+│   │   ├── BreadCrumbs
+│   │   ├── checkbox
+│   │   ├── cookieacception
+│   │   ├── CookiesPolicyPage
+│   │   ├── errorPages
+│   │   ├── HeaderFooter
+│   │   ├── landing-page
+│   │   ├── loader
+│   │   ├── PrivacyPolicyPage
+│   │   ├── ProfileDetail
+│   │   ├── profileList
+│   │   ├── ProfilePage
+│   │   ├── RestorePassword
+│   │   ├── SearchPage
+│   │   ├── SignUp
+│   │   └── terms-and-conditions-app
+│   ├── constants
+│   ├── context
+│   ├── hooks
+│   ├── indexAuthPage.css
+│   ├── index.css
+│   ├── indexHeaderFooterSignUp.css
+│   ├── index.js
+│   ├── reportWebVitals.js
+│   ├── setupTests.js
+│   └── tests
+└── tscconfig.json
 
 # Global variables
 ## **Global variables backend and sample filling**
