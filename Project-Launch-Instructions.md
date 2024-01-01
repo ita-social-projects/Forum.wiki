@@ -49,7 +49,7 @@ EMAIL_HOST_USER=test@test.com
 EMAIL_HOST_PASSWORD=test-password # During the project implementation, replace it with a sophisticated data hashing mechanism
 
 # Origin hostnames allowed to make cross-site HTTP requests
-CORS_ORIGIN_WHITELIST=sample filling =>"http://localhost:3000"
+CORS_ORIGIN_WHITELIST=sample filling =>"http://localhost:8080"
 
 PGADMIN_DEFAULT_PASSWORD=key ... # During the project implementation, replace it with a sophisticated data hashing mechanism
 PGADMIN_DEFAULT_EMAIL=admin@admin.com
@@ -60,7 +60,7 @@ ENGINE= # docker-compose.dev.yml
 POSTGRES_DB=forum
 
 # Additional Configuration
-ALLOWED_ENV_HOST=sample filling =>"http://localhost:3000"
+ALLOWED_ENV_HOST=sample filling =>"http://localhost:8080"
 ```
 
 ## 4. Run Local Server 
@@ -69,6 +69,38 @@ python manage.py makemigrations
 python manage.py migrate
 python manage.py runserver
 ```
+# Setting Up a FrontEnd Local Server  on Port 8080
+
+## 1. Install the required dependencies to start in the FrontEnd folder:
+
+```bash
+$ sudo apt update
+$ sudo apt install nodejs
+$ sudo apt install npm
+```
+## 2. Setuo .env:
+```.env
+REACT_APP_BASE_API_URL=http://localhost:8000
+REACT_APP_PUBLIC_URL=http://localhost:8080
+```
+## 3. Run FrontEnd Server in port 8080:
+``bash 
+$PORT=8080 npm start
+or
+$PORT=8080 npm restart
+```
+
+**PS. If port 8080 is busy, you must select another port and change the line in the file forum/settings.py at:**
+**```**
+**82 CORS_ALLOWED_ORIGINS = [**
+**83    "http://localhost:8080",**
+**84    "http://127.0.0.1",**
+**85    "http://0.0.0.0",**
+**]**
+**```**
+**Also, add the settings.py file to the gitignore list.**
+
+
 
 
 
