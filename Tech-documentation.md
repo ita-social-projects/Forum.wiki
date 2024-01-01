@@ -152,7 +152,7 @@ DEBUG=True or False #Django backend debug mode
 
 ### Origin hostnames allowed to make cross-site HTTP requests
 * CORS_ORIGIN_WHITELIST="frontend address:port" #docker-compose and settings.py
-* CORS_ALLOWED_ORIGINS= sample filling => http://localhost:3000 #settings.py
+* CORS_ALLOWED_ORIGINS= sample filling => http://localhost:8080 #settings.py
 * ALLOWED_ENV_HOST="frontend address:port" #docker-compose and settings.py
 
 ### Used by Docker
@@ -163,7 +163,7 @@ DEBUG=True or False #Django backend debug mode
 
 ## **Global variables frontend and sample filling**
 * REACT_APP_BASE_API_URL= sample filling => http://localhost:8000 # Path to the backend API server
-* REACT_APP_PUBLIC_URL= sample filling => http://localhost:3000 # Path to the frontend visualization 
+* REACT_APP_PUBLIC_URL= sample filling => http://localhost:8080 # Path to the frontend visualization 
 
 ### Global styles in design and frontend customization
 **Fonts:**
