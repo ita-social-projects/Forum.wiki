@@ -86,9 +86,9 @@ REACT_APP_PUBLIC_URL=http://localhost:8080
 ## 3. Run FrontEnd Server in port 8080:
 
 ```bash 
-$PORT=8080 npm start
+PORT=8080 npm start
 or
-$PORT=8080 npm restart
+PORT=8080 npm restart
 ```
 
 **PS. If port 8080 is busy, you must select another port and change the line in the file forum/settings.py at:**
