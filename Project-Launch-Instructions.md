@@ -91,13 +91,13 @@ $PORT=8080 npm restart
 ```
 
 **PS. If port 8080 is busy, you must select another port and change the line in the file forum/settings.py at:**
-**```**
-**82 CORS_ALLOWED_ORIGINS = [**
-**83    "http://localhost:8080",**
-**84    "http://127.0.0.1",**
-**85    "http://0.0.0.0",**
-**]**
-**```**
+``` settings.py
+82 CORS_ALLOWED_ORIGINS = [
+83    "http://localhost:8080",
+84    "http://127.0.0.1",
+85    "http://0.0.0.0",
+]
+```
 **Also, add the settings.py file to the gitignore list.**
 
 
