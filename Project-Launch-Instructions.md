@@ -29,7 +29,7 @@ pip install -r requirements.txt
    GRANT ALL PRIVILEGES ON DATABASE forum TO postgres;
 
 
-## 3. Rename `sample.env` to `.env`.
+## 3. Copy and rename `sample.env` to `.env`.
 
 ``` Setup .env
 # Database Details
