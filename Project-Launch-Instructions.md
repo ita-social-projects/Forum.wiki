@@ -77,6 +77,7 @@ python manage.py runserver
 ```bash
 $ sudo apt update
 $ sudo apt install nodejs
+$ npm install -g react-scripts
 $ sudo apt install npm
 ```
 ## 2. Copy and rename `FrontEnd/sample.env` to `.env`.:
