@@ -8,6 +8,7 @@ _**For Production, Use Complex Names.**_
 ```bash
 pip install -r requirements.txt
 ```
+ps. If error psycopg2==2.9.6 used psycopg2-binary==2.9.6
 
 ## 2. Create the Database
 
@@ -78,7 +79,7 @@ $ sudo apt update
 $ sudo apt install nodejs
 $ sudo apt install npm
 ```
-## 2.  Rename `FrontEnd/sample.env` to `.env`.:
+## 2. Copy and rename `FrontEnd/sample.env` to `.env`.:
 ```.env
 REACT_APP_BASE_API_URL=http://localhost:8000
 REACT_APP_PUBLIC_URL=http://localhost:8080
