@@ -104,7 +104,7 @@ PORT=8080 npm restart
 ```
 **Also, add the settings.py file to the gitignore list.**
 
-## 4.Version control in the package.json file. To rebuild the project, run npm install
+## 4. Version REACT control in the package.json file. To rebuild the project, run npm install
 
 ``` bash
  npm install
