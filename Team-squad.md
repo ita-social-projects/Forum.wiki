@@ -23,5 +23,6 @@
 | [Makarii Hlyva](https://github.com/mojoym) | Dev           | product development | 04.08.2023 - 03.10.2023|
 | [Uzun Diana](https://github.com/ddianaoo)   | Dev           | product development    |   29.06.2023 - Now            | 
 | [Oleksandra Chernenko](https://github.com/Shushunya) | Dev           | product development    |    29.06.2023 - Now           | 
+| [Roman Mykolyshyn](https://github.com/romanmyko) | Dev           | product development    |    15.11.2023 - Now           | 
 |  | Dev           | product development    |               | 
 |    | Dev           | product development    |              | 
