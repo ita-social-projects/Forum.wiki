@@ -1,0 +1,3 @@
+* [ ] asterisk
+- [X] minus
++ [ ] plus
