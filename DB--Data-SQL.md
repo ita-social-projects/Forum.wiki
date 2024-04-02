@@ -29,3 +29,10 @@ VALUES
 (24, 'Chernihiv Oblast', 'Чернігівська область'),
 (25, 'Crimea', 'Крим');
 ```
+or fixture region/activities/categories
+``` fixture
+python manage.py loaddata ./profiles/fixtures/regions.yaml
+python manage.py loaddata ./profiles/fixtures/activities.yaml
+python manage.py loaddata ./profiles/fixtures/categories.yaml
+
+```
