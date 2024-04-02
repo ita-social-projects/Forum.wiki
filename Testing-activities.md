@@ -5,6 +5,10 @@ Test scenarios - [excel link](https://docs.google.com/spreadsheets/d/1aigzCAwFNk
 ```shell
 $ python manage.py test
 ```
+or 
+```
+python manage.py test --settings=forum.test_setting
+```
 ## Unit Tests:
 The codebase includes comprehensive unit tests to ensure the reliability and functionality of various components.
 
