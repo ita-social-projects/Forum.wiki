@@ -176,5 +176,5 @@ DEBUG=True or False #Django backend debug mode
   #282c34,
 
 # **Database schema**
-![dbv1](https://github.com/ita-social-projects/Forum/assets/123646984/57a1ba1c-6d36-4308-8207-500d10e46960)
+![db04022024](https://github.com/ita-social-projects/Forum/assets/123646984/f6b5eea2-2bd9-45b0-9420-7e35a6415cbe)
 
