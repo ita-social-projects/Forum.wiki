@@ -167,8 +167,12 @@ DEBUG=True or False #Django backend debug mode
 
 ### Global styles in design and frontend customization
 **Fonts:**
-- sample filling =>  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@200&display=swap');
-
+```fonts
+  --font-main: 'Inter', sans-serif;
+  --font-messages: 'Roboto', sans-serif;
+  --font-error: 'Roboto', sans-serif;
+  --font-logo: 'Geologica', sans-serif;
+```
 **Color:**
   #61dafb,
   #0B6C61,
