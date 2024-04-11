@@ -1,6 +1,7 @@
 ## Run progect localy in linux
--create file in linux. *.sh
--give file run rules.
+1.  -create file in linux. *.sh
+
+2. -give file run rules.
 
 ``` cmand
 chmod +x forum.sh
@@ -11,7 +12,7 @@ absolute path
 pwd 
 ```
 
-file content
+3. file content
 ``` comand
 #!/bin/bash
 export PORT=8080
