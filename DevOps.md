@@ -1,9 +1,9 @@
 ## Run progect localy in linux
-1.  -create file in linux. forum.sh or your name.sh
+1. Create file in linux forum.sh or your name.sh
 
-2. -give file run rules.
+2. Give file run rules.
 
-``` cmand
+``` comand
 chmod +x forum.sh
 ```
 
@@ -21,4 +21,4 @@ sleep 5
 gnome-terminal -- /bin/bash -c 'cd /home/AbsolutePath/Forum/FrontEnd && npm restart; exec bash'
 ```
 
-**ps. place the file outside the workspace**
+**ps. Place the file outside the workspace**
