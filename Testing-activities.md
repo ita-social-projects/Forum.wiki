@@ -8,6 +8,7 @@ $ python manage.py test
 or 
 ```
 python manage.py test --settings=forum.test_setting
+python manage.py test --settings=forum.test_setting -v 2
 ```
 ## Unit Tests:
 The codebase includes comprehensive unit tests to ensure the reliability and functionality of various components.
