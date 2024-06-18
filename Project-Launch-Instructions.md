@@ -80,6 +80,14 @@ $ sudo apt install nodejs
 $ npm install -g react-scripts
 $ sudo apt install npm
 ```
+
+For MacOS
+```bash
+$ brew update
+$ brew install node
+$ npm install -g react-scripts
+```
+
 ## 2. Copy and rename `FrontEnd/sample.env` to `.env`.:
 ```.env
 REACT_APP_BASE_API_URL=http://localhost:8000
