@@ -25,4 +25,4 @@
 | [Oleksandra Chernenko](https://github.com/Shushunya) | Dev           | product development    |    29.06.2023 - Now           | 
 | [Roman Mykolyshyn](https://github.com/romanmyko) | Dev           | product development    |    15.11.2023 - Now           | 
 | [Ostap Ohorodnyk](https://github.com/ohorodnykostap) | Dev           | product development    |    15.11.2023 - Now           | 
-|  [Yurii Kuzyk]  | Dev           | product development    |     15.04.2024 - Now         | 
+|  [Yurii Kuzyk](https://github.com/KuzykY)  | Dev           | product development    |     15.04.2024 - Now         | 
