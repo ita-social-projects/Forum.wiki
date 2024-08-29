@@ -1,4 +1,4 @@
-Correct application operation (in terms of modearation autoapprove functionality, to be precise) requires a running Celery worker and a Redis server. The simplest way to start Redis is:
+Correct application operation (in terms of moderation autoapprove functionality, to be precise) requires a running Celery worker and a Redis server. The simplest way to start Redis is:
 
 `docker run --rm -p 6379:6379 redis:7`
 
