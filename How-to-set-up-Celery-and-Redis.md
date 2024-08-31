@@ -8,7 +8,7 @@ Don't forget to install Celery via pip.
 ```instal
 pip install -r requirements.txt
 ```
-Add in .env
+Add in BackEnd .env
 ```.env 
 REDIS_URL= redis://localhost:6379/0
 ```
