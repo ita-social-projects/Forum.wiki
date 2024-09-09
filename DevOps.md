@@ -16,7 +16,8 @@ pwd
 ``` comand
 #!/bin/bash
 export PORT=8080
-gnome-terminal -- python /home/AbsolutePath/Forum/BackEnd/manage.py runserver
+gnome-terminal -- python /home/AbsolutePath/Forum/BackEnd/manage.py runserver 8000
+sleep 5
 gnome-terminal -- python /home/AbsolutePath/Forum/BackEnd/celery -A forum worker --loglevel=info
 sleep 5
 gnome-terminal -- /bin/bash -c 'cd /home/AbsolutePath/Forum/FrontEnd && npm restart; exec bash'
