@@ -66,7 +66,7 @@ ALLOWED_ENV_HOST=sample filling =>"http://localhost:8080"
 REDIS_URL= sample filling =>  redis://localhost:6379/0 #local
 
 #ReCAPTCHA
-RECAPTCHA_PRIVATE_KEY =key ... # During the project implementation, replace it with actual key from Google
+RECAPTCHA_V2_PRIVATE_KEY=key ... # During the project implementation, replace it with actual key from Google
 ```
 
 ## 4. Run Local Server 
