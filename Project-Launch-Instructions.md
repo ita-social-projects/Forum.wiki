@@ -67,6 +67,7 @@ REDIS_URL= sample filling =>  redis://localhost:6379/0 #local
 
 #ReCAPTCHA
 RECAPTCHA_V2_PRIVATE_KEY=key ... # During the project implementation, replace it with actual key from Google
+RECAPTCHA_URL="https://www.google.com/recaptcha/api/siteverify"
 ```
 
 ## 4. Run Local Server 
