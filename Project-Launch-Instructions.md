@@ -62,6 +62,11 @@ POSTGRES_DB=forum
 
 # Additional Configuration
 ALLOWED_ENV_HOST=sample filling =>"http://localhost:8080"
+
+REDIS_URL= sample filling =>  redis://localhost:6379/0 #local
+
+#ReCAPTCHA
+RECAPTCHA_PRIVATE_KEY =key ... # During the project implementation, replace it with actual key from Google
 ```
 
 ## 4. Run Local Server 
@@ -92,6 +97,8 @@ $ npm install -g react-scripts
 ```.env
 REACT_APP_BASE_API_URL=http://localhost:8000
 REACT_APP_PUBLIC_URL=http://localhost:8080
+
+REACT_APP_RECAPTCHA_SITE_KEY =key ... # During the project implementation, replace it with actual key from Google
 ```
 ## 3. Run FrontEnd Server in port 8080:
 
