@@ -98,7 +98,7 @@ $ npm install -g react-scripts
 REACT_APP_BASE_API_URL=http://localhost:8000
 REACT_APP_PUBLIC_URL=http://localhost:8080
 
-REACT_APP_RECAPTCHA_SITE_KEY =key ... # During the project implementation, replace it with actual key from Google
+REACT_APP_RECAPTCHA_V2_SITE_KEY=key ... # During the project implementation, replace it with actual key from Google
 ```
 ## 3. Run FrontEnd Server in port 8080:
 
