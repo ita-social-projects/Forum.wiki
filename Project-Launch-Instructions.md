@@ -66,7 +66,7 @@ ALLOWED_ENV_HOST=sample filling =>"http://localhost:8080"
 REDIS_URL= sample filling =>  redis://localhost:6379/0 #local
 
 #ReCAPTCHA
-RECAPTCHA_V2_PRIVATE_KEY=key ... # During the project implementation, replace it with actual key from Google
+RECAPTCHA_V2_PRIVATE_KEY="6LeIxAcTAAAAAGG-vFI1TnRWxMZNFuojJ4WifJWe"... # this is a test key
 RECAPTCHA_URL="https://www.google.com/recaptcha/api/siteverify"
 ```
 
@@ -99,7 +99,7 @@ $ npm install -g react-scripts
 REACT_APP_BASE_API_URL=http://localhost:8000
 REACT_APP_PUBLIC_URL=http://localhost:8080
 
-REACT_APP_RECAPTCHA_V2_SITE_KEY=key ... # During the project implementation, replace it with actual key from Google
+REACT_APP_RECAPTCHA_V2_SITE_KEY="6LeIxAcTAAAAAJcZVRqyHh71UMIEGNQ_MXjiZKhI" ... # this is a test key
 ```
 ## 3. Run FrontEnd Server in port 8080:
 
