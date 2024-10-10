@@ -5,5 +5,11 @@
 RECAPTCHA_V2_PRIVATE_KEY = '6LeIxAcTAAAAAGG-vFI1TnRWxMZNFuojJ4WifJWe' # this is test key
 RECAPTCHA_URL='https://www.google.com/recaptcha/api/siteverify'
 ```
+## FrontEnd .env add
+``` env
+REACT_APP_RECAPTCHA_V2_SITE_KEY=6LeIxAcTAAAAAJcZVRqyHh71UMIEGNQ_MXjiZKhI # this is test key
+```
+
+
 
 
