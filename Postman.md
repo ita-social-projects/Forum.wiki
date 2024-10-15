@@ -1,9 +1,9 @@
 # Headers 
-key
+Key
 ```key
 Authorization
 ```
-value
+Value
 ```value
 Token *******************
 ```
