@@ -1,15 +1,15 @@
 # Rules .To the Import sequence React modules in code
 * Libraries (for example, React, Redux, React Router, and other npm libraries).
-empty row
+_* empty row_
 * CSS modules or styles (to ensure styles are applied before components that use them).
-empty row
+_* empty row_
 * Components (start with more global components if any, then import internal components).
-empty row
+_* empty row_
 * Custom hooks (if used).
-empty row
+_* empty row_
 * Other resources (such as images or other specific imports).
-empty row
-empty row
+_* empty row_
+_* empty row_
 
 ```sample
 import { useState, useEffect } from 'react';
