@@ -27,3 +27,4 @@
 | [Ostap Ohorodnyk](https://github.com/ohorodnykostap) | Dev           | product development    |    15.11.2023 - Now           | 
 |  [Yurii Kuzyk](https://github.com/KuzykY)  | Dev           | product development    |     18.03.2024 - Now         | 
 | [Yan Zhylavyi](https://github.com/YanZhylavy)  | Dev         | product development    |   18.03.2024 - Now      |
+| [Andriy Danchyshyn](https://github.com/Andrewakiv)  | Dev         | product development    |   18.06.2024 - Now      |
